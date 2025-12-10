@@ -1,0 +1,12 @@
+tensorflow==2.15.1
+opencv-python
+numpy
+pandas
+scikit-learn
+flask
+streamlit
+matplotlib
+seaborn
+joblib
+Pillow
+tqdm
